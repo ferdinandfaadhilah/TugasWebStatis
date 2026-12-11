@@ -1,0 +1,1214 @@
+<!-- =========================================================
+     1. STRUKTUR DASAR HTML
+     Bagian ini menentukan tipe dokumen, bahasa, encoding,
+     viewport, judul halaman, dan file CSS yang digunakan.
+========================================================= -->
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <!-- Menentukan karakter yang digunakan oleh halaman -->
+    <meta charset="UTF-8">
+
+    <!-- Membuat website responsive pada berbagai ukuran layar -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Judul yang tampil pada tab browser -->
+    <title>tugassaaswebsitestatis</title>
+
+    <!-- Menghubungkan HTML dengan file CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     2. NAVBAR
+     Bagian navigasi utama website yang berisi nama brand
+     dan link menuju setiap section.
+========================================================= -->
+
+<nav>
+
+    <!-- Nama atau logo dari coffee shop -->
+    <h1>Kopi Senja</h1>
+
+    <!-- Daftar menu navigasi -->
+    <ul>
+
+        <!-- Link menuju section Beranda -->
+        <li>
+            <a href="#beranda">Beranda</a>
+        </li>
+
+        <!-- Link menuju section Menu -->
+        <li>
+            <a href="#menu">Menu</a>
+        </li>
+
+        <!-- Link menuju section Galeri -->
+        <li>
+            <a href="#galeri">Galeri</a>
+        </li>
+
+        <!-- Link menuju section Lokasi -->
+        <li>
+            <a href="#lokasi">Lokasi & Jam Buka</a>
+        </li>
+
+        <!-- Link menuju section Kontak -->
+        <li>
+            <a href="#kontak">Kontak</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+
+<!-- =========================================================
+     3. HERO / BERANDA
+     Bagian pertama yang dilihat pengunjung ketika membuka
+     website. Berisi headline, deskripsi, tombol, dan gambar.
+========================================================= -->
+
+<section class="hero" id="beranda">
+
+
+    <!-- Container untuk teks pada hero section -->
+    <div class="group-text">
+
+
+        <!-- Teks kecil di atas judul utama -->
+        <span class="hero-subtitle">
+            SELAMAT DATANG DI KOPI SENJA
+        </span>
+
+
+        <!-- Judul utama website -->
+        <h1>
+
+            Secangkir kopi,
+
+            <!-- Membuat baris baru -->
+            <br>
+
+            cerita yang tak terlupa.
+
+        </h1>
+
+
+        <!-- Deskripsi singkat mengenai coffee shop -->
+        <p>
+
+            Nikmati berbagai pilihan kopi dan makanan
+            dalam suasana kafe yang nyaman dan santai.
+
+        </p>
+
+
+        <!-- Container untuk tombol hero -->
+        <div class="hero-button">
+
+
+            <!-- Tombol untuk menuju section menu -->
+            <a href="#menu">
+                Lihat Menu
+            </a>
+
+
+            <!-- Tombol untuk menuju section lokasi -->
+            <a href="#lokasi">
+                Kunjungi Kami
+            </a>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Container untuk gambar hero -->
+    <div class="group-image">
+
+
+        <!-- Gambar suasana coffee shop -->
+        <img
+            src="https://i.pinimg.com/1200x/aa/bb/39/aabb39ea70e4edd6bd94604d26d8ed32.jpg"
+            alt="Suasana Kopi Senja"
+        >
+
+
+        <!-- Teks yang ditampilkan pada area gambar -->
+        <div class="image-text">
+
+            Kopi pilihan setiap hari
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     4. SECTION MENU
+     Bagian ini menampilkan daftar makanan dan minuman
+     yang tersedia di Kopi Senja.
+========================================================= -->
+
+<section class="menu" id="menu">
+
+
+    <!-- Label kecil untuk section menu -->
+    <span class="subtitle">
+
+        MENU PILIHAN
+
+    </span>
+
+
+    <!-- Judul section menu -->
+    <h1>
+
+        Minuman & Makanan untuk setiap mood
+
+    </h1>
+
+
+    <!-- Deskripsi section menu -->
+    <p class="menu-desc">
+
+        Dari kopi sampai makanan ringan,
+        semuanya dibuat untuk menemani waktu santai.
+
+    </p>
+
+
+
+    <!-- Container yang menampung seluruh card menu -->
+    <div class="menu-container">
+
+
+
+        <!-- =================================================
+             5. CARD MENU MINUMAN
+             Berisi daftar minuman yang tersedia.
+        ================================================== -->
+
+        <div class="menu-card">
+
+
+            <!-- Judul kategori -->
+            <h2>
+
+                Minuman
+
+            </h2>
+
+
+            <!-- Deskripsi kategori -->
+            <p>
+
+                Coffee, non-coffee, dan minuman lainnya
+
+            </p>
+
+
+
+            <!-- Item menu pertama -->
+            <div class="menu-item">
+
+                <div>
+
+                    <!-- Nama menu -->
+                    <h3>
+
+                        Senja Latte
+
+                    </h3>
+
+
+                    <!-- Deskripsi menu -->
+                    <p>
+
+                        Espresso, creamy milk, dan hint gula aren.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Harga menu -->
+                <b>
+
+                    Rp38K
+
+                </b>
+
+            </div>
+
+
+
+            <!-- Item menu kedua -->
+            <div class="menu-item">
+
+                <div>
+
+                    <h3>
+
+                        Cold Brew Citrus
+
+                    </h3>
+
+                    <p>
+
+                        Cold brew dengan sentuhan jeruk segar.
+
+                    </p>
+
+                </div>
+
+
+                <b>
+
+                    Rp36K
+
+                </b>
+
+            </div>
+
+
+
+            <!-- Item menu ketiga -->
+            <div class="menu-item">
+
+                <div>
+
+                    <h3>
+
+                        Matcha Cloud
+
+                    </h3>
+
+                    <p>
+
+                        Matcha premium dengan foam lembut.
+
+                    </p>
+
+                </div>
+
+
+                <b>
+
+                    Rp40K
+
+                </b>
+
+            </div>
+
+
+
+            <!-- Item menu keempat -->
+            <div class="menu-item">
+
+                <div>
+
+                    <h3>
+
+                        Chocolate Hazelnut
+
+                    </h3>
+
+                    <p>
+
+                        Cokelat dengan aroma hazelnut.
+
+                    </p>
+
+                </div>
+
+
+                <b>
+
+                    Rp42K
+
+                </b>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             6. CARD MENU MAKANAN
+             Berisi daftar makanan yang tersedia.
+        ================================================== -->
+
+        <div class="menu-card">
+
+
+            <!-- Judul kategori -->
+            <h2>
+
+                Makanan
+
+            </h2>
+
+
+            <!-- Deskripsi kategori -->
+            <p>
+
+                Snack, pastry, dan makanan ringan
+
+            </p>
+
+
+
+            <!-- Item makanan pertama -->
+            <div class="menu-item">
+
+                <div>
+
+                    <h3>
+
+                        Butter Croissant
+
+                    </h3>
+
+                    <p>
+
+                        Croissant lembut dan fresh dari oven.
+
+                    </p>
+
+                </div>
+
+
+                <b>
+
+                    Rp28K
+
+                </b>
+
+            </div>
+
+
+
+            <!-- Item makanan kedua -->
+            <div class="menu-item">
+
+                <div>
+
+                    <h3>
+
+                        Truffle Egg Toast
+
+                    </h3>
+
+                    <p>
+
+                        Roti dengan telur dan aroma truffle.
+
+                    </p>
+
+                </div>
+
+
+                <b>
+
+                    Rp58K
+
+                </b>
+
+            </div>
+
+
+
+            <!-- Item makanan ketiga -->
+            <div class="menu-item">
+
+                <div>
+
+                    <h3>
+
+                        Chicken Katsu Sando
+
+                    </h3>
+
+                    <p>
+
+                        Chicken crispy dengan roti lembut.
+
+                    </p>
+
+                </div>
+
+
+                <b>
+
+                    Rp64K
+
+                </b>
+
+            </div>
+
+
+
+            <!-- Item makanan keempat -->
+            <div class="menu-item">
+
+                <div>
+
+                    <h3>
+
+                        Pasta Creamy Mushroom
+
+                    </h3>
+
+                    <p>
+
+                        Pasta creamy dengan jamur.
+
+                    </p>
+
+                </div>
+
+
+                <b>
+
+                    Rp72K
+
+                </b>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     7. INFORMATION BAR
+     Bar yang berisi beberapa keunggulan atau karakteristik
+     dari Kopi Senja.
+========================================================= -->
+
+<div class="info-bar">
+
+
+    <!-- Informasi keunggulan coffee shop -->
+    <span>
+        SPECIALTY COFFEE
+    </span>
+
+
+    <span>
+        FRESH PASTRY
+    </span>
+
+
+    <span>
+        COMFORT FOOD
+    </span>
+
+
+    <span>
+        COZY AMBIENCE
+    </span>
+
+
+    <span>
+        CENTRAL BOGOR
+    </span>
+
+
+    <!-- Pengulangan untuk kebutuhan desain/marquee -->
+    <span>
+        SPECIALTY COFFEE
+    </span>
+
+
+</div>
+
+
+
+<!-- =========================================================
+     8. SECTION GALERI
+     Menampilkan kumpulan foto suasana dan sudut coffee shop.
+========================================================= -->
+
+<section class="galeri" id="galeri">
+
+
+    <!-- Label section -->
+    <span class="subtitle">
+
+        GALERI
+
+    </span>
+
+
+    <!-- Judul section -->
+    <h1>
+
+        Sudut-sudut favorit di dalam kafe
+
+    </h1>
+
+
+
+    <!-- Container untuk kumpulan gambar -->
+    <div class="galeri-grid">
+
+
+        <!-- Gambar galeri pertama -->
+        <img
+            src="https://i.pinimg.com/1200x/54/cd/c9/54cdc9c20d38566a42e01a04322a518d.jpg"
+            alt=""
+        >
+
+
+        <!-- Gambar galeri kedua -->
+        <img
+            src="https://i.pinimg.com/736x/20/f3/7b/20f37b5e14d119481a057b44ad948697.jpg"
+            alt=""
+        >
+
+
+        <!-- Gambar galeri ketiga -->
+        <img
+            src="https://i.pinimg.com/736x/72/72/41/727241fdbd2a8f97337b74e0c12693b5.jpg"
+            alt=""
+        >
+
+
+        <!-- Gambar galeri keempat -->
+        <img
+            src="https://i.pinimg.com/736x/e7/95/50/e795504d1b983cb133ce7a11643fc414.jpg"
+            alt=""
+        >
+
+
+        <!-- Gambar galeri kelima -->
+        <img
+            src="https://i.pinimg.com/736x/3f/e2/97/3fe2970a9996fe587790af6942a8cede.jpg"
+            alt=""
+        >
+
+
+        <!-- Gambar galeri keenam -->
+        <img
+            src="https://i.pinimg.com/736x/28/04/ca/2804ca9976e7b0489988e145fe63f78f.jpg"
+            alt=""
+        >
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     9. SECTION LOKASI & JAM BUKA
+     Berisi informasi alamat, jam operasional, akses,
+     gambar lokasi, dan tombol Google Maps.
+========================================================= -->
+
+<section class="lokasi" id="lokasi">
+
+
+    <!-- Container untuk gambar lokasi -->
+    <div class="lokasi-image">
+
+
+        <!-- Gambar yang berhubungan dengan lokasi -->
+        <img
+            src="https://i.pinimg.com/736x/80/1f/59/801f5905acee80001264fbd6eebd66b3.jpg"
+            alt=""
+        >
+
+
+    </div>
+
+
+
+    <!-- Container untuk informasi lokasi -->
+    <div class="lokasi-info">
+
+
+        <!-- Judul kecil -->
+        <span>
+
+            LOKASI & JAM BUKA
+
+        </span>
+
+
+        <!-- Judul utama -->
+        <h1>
+
+            Mudah dijangkau,
+            nyaman untuk singgah lebih lama.
+
+        </h1>
+
+
+
+        <!-- Informasi alamat -->
+        <div class="info-item">
+
+
+            <h3>
+
+                Alamat
+
+            </h3>
+
+
+            <p>
+
+                Jl. Raya Bogor No. 123, Bogor
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- Informasi jam operasional -->
+        <div class="info-item">
+
+
+            <h3>
+
+                Jam Operasional
+
+            </h3>
+
+
+            <p>
+
+                Senin–Jumat: 08:00–22:00 WIB
+
+            </p>
+
+
+            <p>
+
+                Sabtu–Minggu: 08:00–23:00 WIB
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- Informasi akses -->
+        <div class="info-item">
+
+
+            <h3>
+
+                Akses
+
+            </h3>
+
+
+            <p>
+
+                Tersedia area parkir dan mudah dijangkau.
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- Tombol lokasi -->
+        <div class="lokasi-button">
+
+
+            <!-- Membuka Google Maps di tab baru -->
+            <a
+                href="https://maps.app.goo.gl/ZyT8oZHn6MPCPqRb9"
+                target="_blank"
+            >
+
+                Buka Maps
+
+            </a>
+
+
+            <!-- Menuju section kontak -->
+            <a href="#kontak">
+
+                Tanya Reservasi
+
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     10. SECTION KONTAK
+     Berisi ajakan untuk menghubungi Kopi Senja serta
+     informasi kontak seperti telepon, email, dan Instagram.
+========================================================= -->
+
+<section class="kontak" id="kontak">
+
+
+
+    <!-- =====================================================
+         11. BAGIAN KIRI KONTAK
+         Berisi headline, deskripsi, dan tombol kontak.
+    ====================================================== -->
+
+    <div class="kontak-kiri">
+
+
+        <!-- Label section -->
+        <span>
+
+            Kontak
+
+        </span>
+
+
+        <!-- Judul utama -->
+        <h1>
+
+            Siap untuk coffee
+            break terbaik Anda di
+            Bogor?
+
+        </h1>
+
+
+        <!-- Deskripsi -->
+        <p>
+
+            Datang untuk meeting santai, brunch akhir pekan,
+            atau sekadar menikmati secangkir kopi yang dibuat
+            dengan serius. Kami siap menyambut Anda dengan
+            suasana yang hangat dan pelayanan yang personal.
+
+        </p>
+
+
+
+        <!-- Container tombol kontak -->
+        <div class="kontak-button">
+
+
+            <!-- Tombol WhatsApp -->
+            <a
+                href="https://wa.me/6287861475293"
+                target="_blank"
+                class="btn"
+            >
+
+                Chat WhatsApp
+
+            </a>
+
+
+            <!-- Tombol menuju kontak -->
+            <a
+                href="#kontak"
+                class="btn"
+            >
+
+                Hubungi Kami
+
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =====================================================
+         12. BAGIAN KANAN KONTAK
+         Berisi informasi kontak Kopi Senja.
+    ====================================================== -->
+
+    <div class="kontak-kanan">
+
+
+        <!-- Judul informasi kontak -->
+        <h2>
+
+            Informasi Kontak
+
+        </h2>
+
+
+
+        <!-- Informasi nomor telepon -->
+        <div class="kontak-info">
+
+
+            <h3>
+
+                Telepon
+
+            </h3>
+
+
+            <p>
+
+                +62 87861475293
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- Informasi email -->
+        <div class="kontak-info">
+
+
+            <h3>
+
+                ✉ Email
+
+            </h3>
+
+
+            <p>
+
+                kopisenjabogor@gmail.com
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- Informasi Instagram -->
+        <div class="kontak-info">
+
+
+            <h3>
+
+                ◎ Instagram
+
+            </h3>
+
+
+            <p>
+
+                @kopisenjabogor
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =========================================================
+     13. INFORMASI TAMBAHAN
+     Berisi informasi mengenai kegiatan yang cocok dilakukan,
+     suasana kafe, dan waktu yang disarankan untuk berkunjung.
+========================================================= -->
+
+<div class="kontak-bawah">
+
+
+    <!-- Informasi kegiatan -->
+    <div>
+
+
+        <span>
+
+            Sesuai untuk
+
+        </span>
+
+
+        <h3>
+
+            Nongkrong & meetings
+
+        </h3>
+
+
+    </div>
+
+
+
+    <!-- Informasi suasana -->
+    <div>
+
+
+        <span>
+
+            Suasana
+
+        </span>
+
+
+        <h3>
+
+            Cahaya yang hangat,
+            ruangan yang nyaman dan mewah
+
+        </h3>
+
+
+    </div>
+
+
+
+    <!-- Informasi saran waktu -->
+    <div>
+
+
+        <span>
+
+            Saran
+
+        </span>
+
+
+        <h3>
+
+            Pagi yang segar & Malam yang tenang
+
+        </h3>
+
+
+    </div>
+
+
+</div>
+
+
+
+<!-- =========================================================
+     14. FOOTER
+     Bagian paling bawah website yang berisi informasi brand,
+     navigasi, kontak, copyright, dan sosial media.
+========================================================= -->
+
+<footer>
+
+
+
+    <!-- =====================================================
+         15. FOOTER ATAS
+         Berisi brand, navigasi, dan informasi kontak.
+    ====================================================== -->
+
+    <div class="footer-atas">
+
+
+
+        <!-- Informasi brand -->
+        <div class="footer-brand">
+
+
+            <!-- Nama brand -->
+            <h2>
+
+                Kopi Senja Bogor
+
+            </h2>
+
+
+            <!-- Deskripsi brand -->
+            <p>
+
+                Kafe modern di Bogor dengan suasana cozy,
+                kopi berkualitas, dan menu comfort food
+                untuk pengalaman yang hangat dan berkesan.
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- Navigasi footer -->
+        <div class="footer-nav">
+
+
+            <h3>
+
+                Navigasi
+
+            </h3>
+
+
+            <!-- Link menuju menu -->
+            <a href="#menu">
+
+                Menu
+
+            </a>
+
+
+            <!-- Link menuju galeri -->
+            <a href="#galeri">
+
+                Galeri
+
+            </a>
+
+
+            <!-- Link menuju lokasi -->
+            <a href="#lokasi">
+
+                Lokasi
+
+            </a>
+
+
+            <!-- Link menuju kontak -->
+            <a href="#kontak">
+
+                Kontak
+
+            </a>
+
+
+        </div>
+
+
+
+        <!-- Informasi kontak footer -->
+        <div class="footer-kontak">
+
+
+            <h3>
+
+                Kontak
+
+            </h3>
+
+
+            <p>
+
+                Jl. Senopati Raya No. 28, Bogor
+
+            </p>
+
+
+            <p>
+
+                +62 2112345678
+
+            </p>
+
+
+            <p>
+
+                hallo@kopisenjabogor.com
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =====================================================
+         16. FOOTER BAWAH
+         Berisi copyright dan link tambahan.
+    ====================================================== -->
+
+    <div class="footer-bawah">
+
+
+        <!-- Copyright website -->
+        <p>
+
+            © 2026 Kopi Senja Bogor.
+            All rights reserved.
+
+        </p>
+
+
+
+        <!-- Link tambahan -->
+        <div>
+
+
+            <!-- Kembali ke bagian paling atas -->
+            <a href="#">
+
+                Back to top
+
+            </a>
+
+
+            <!-- Link Instagram -->
+            <a
+                href="https://www.instagram.com/perdinunnn/"
+                target="_blank"
+            >
+
+                Instagram
+
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+
+</footer>
+
+
+</body>
+
+</html>

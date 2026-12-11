@@ -1,0 +1,926 @@
+/* =========================================================
+   1. RESET / PENGATURAN DASAR
+   Menghapus margin dan padding bawaan browser serta
+   membuat ukuran elemen lebih mudah dikontrol.
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+
+/* =========================================================
+   2. NAVBAR
+   Mengatur posisi, warna, ukuran, dan tampilan navbar.
+========================================================= */
+
+body {
+    padding-top: 70px;
+}
+
+
+/* Mengatur navbar agar berada di bagian atas halaman */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #f8f4ef;
+
+    padding: 15px 30px;
+
+    border-bottom: 1px solid #e5d8cc;
+
+    /* Membuat navbar tetap berada di atas ketika halaman di-scroll */
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    /* Membuat navbar berada di atas elemen lainnya */
+    z-index: 1000;
+}
+
+
+/* Mengatur warna nama brand Kopi Senja */
+nav h1 {
+    color: #2b211d;
+}
+
+
+/* Mengatur daftar menu navbar */
+nav ul {
+    display: flex;
+
+    /* Menghilangkan bullet dari list */
+    list-style: none;
+
+    /* Memberikan jarak antar menu */
+    gap: 20px;
+}
+
+
+/* Mengatur tampilan link pada navbar */
+nav ul li a {
+    color: #2b211d;
+
+    /* Menghilangkan garis bawah link */
+    text-decoration: none;
+}
+
+
+
+/* =========================================================
+   3. HERO SECTION
+   Mengatur bagian utama/landing page website yang berisi
+   teks, tombol, dan gambar utama.
+========================================================= */
+
+.hero {
+    width: 90%;
+
+    /* Membatasi ukuran maksimum hero */
+    max-width: 1200px;
+
+    /* Membuat hero berada di tengah halaman */
+    margin: 80px auto;
+
+    /* Membuat layout menjadi dua kolom */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    /* Menengahkan isi secara vertikal */
+    align-items: center;
+
+    /* Jarak antara teks dan gambar */
+    gap: 60px;
+}
+
+
+/* Mengatur teks kecil "SELAMAT DATANG DI KOPI SENJA" */
+.hero-subtitle {
+    color: #9b6a42;
+
+    font-size: 14px;
+
+    /* Memberikan jarak antar huruf */
+    letter-spacing: 3px;
+
+    font-weight: bold;
+}
+
+
+/* Mengatur judul utama pada hero */
+.hero h1 {
+    color: #2b211d;
+
+    font-size: 55px;
+
+    /* Mengatur jarak antar baris */
+    line-height: 1.1;
+
+    margin: 20px 0;
+}
+
+
+/* Mengatur paragraf pada hero */
+.hero p {
+    color: #666;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    /* Membatasi lebar paragraf */
+    max-width: 500px;
+
+    margin-bottom: 30px;
+}
+
+
+/* Mengatur container tombol hero */
+.hero-button {
+    display: flex;
+
+    /* Jarak antar tombol */
+    gap: 15px;
+}
+
+
+/* Mengatur tampilan tombol hero */
+.hero-button a {
+    text-decoration: none;
+
+    padding: 14px 25px;
+
+    /* Membuat tombol berbentuk rounded */
+    border-radius: 30px;
+
+    border: 1px solid #9b6a42;
+
+    color: #9b6a42;
+
+    /* Animasi ketika tombol berubah */
+    transition: 0.3s;
+}
+
+
+/* Mengatur tombol hero pertama */
+.hero-button a:first-child {
+    background-color: #9b6a42;
+
+    color: white;
+}
+
+
+/* Memberikan efek ketika tombol diarahkan cursor */
+.hero-button a:hover {
+    transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   4. GAMBAR HERO
+   Mengatur gambar utama pada bagian hero.
+========================================================= */
+
+
+/* Container gambar */
+.group-image {
+    position: relative;
+}
+
+
+/* Mengatur ukuran dan tampilan gambar hero */
+.group-image img {
+    width: 100%;
+
+    height: 500px;
+
+    /* Membuat gambar memenuhi area tanpa merusak proporsi */
+    object-fit: cover;
+
+    border-radius: 30px;
+
+    /* Menghilangkan jarak bawaan gambar */
+    display: block;
+
+    transition: 0.3s;
+}
+
+
+/* Efek ketika cursor diarahkan ke gambar */
+.group-image img:hover {
+    transform: scale(1.02);
+}
+
+
+/* Mengatur label teks yang berada di atas gambar */
+.image-text {
+    position: absolute;
+
+    bottom: 25px;
+    left: 25px;
+
+    background-color: white;
+
+    padding: 15px 20px;
+
+    border-radius: 15px;
+
+    color: #2b211d;
+
+    /* Memberikan bayangan pada label */
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+
+/* =========================================================
+   5. MENU SECTION
+   Mengatur bagian daftar makanan dan minuman.
+========================================================= */
+
+.menu {
+    background-color: #f8f4ef;
+
+    padding: 60px 50px;
+
+    /* Membuat seluruh teks berada di tengah */
+    text-align: center;
+}
+
+
+/* Mengatur subtitle pada menu */
+.menu .subtitle {
+    color: #9b6a42;
+
+    letter-spacing: 4px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* Mengatur judul utama menu */
+.menu > h1 {
+    font-size: 45px;
+
+    color: #2b211d;
+
+    margin: 15px 0;
+}
+
+
+/* Mengatur deskripsi menu */
+.menu-desc {
+    color: #666;
+
+    font-size: 16px;
+
+    margin-bottom: 50px;
+}
+
+
+/* Container untuk dua card menu */
+.menu-container {
+    display: grid;
+
+    /* Membuat dua kolom */
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+
+    max-width: 1100px;
+
+    /* Membuat container berada di tengah */
+    margin: auto;
+}
+
+
+/* Mengatur tampilan card menu */
+.menu-card {
+    background-color: white;
+
+    border: 1px solid #e5d8cc;
+
+    border-radius: 25px;
+
+    padding: 30px;
+
+    /* Isi card rata kiri */
+    text-align: left;
+}
+
+
+/* Mengatur judul kategori menu */
+.menu-card h2 {
+    color: #2b211d;
+
+    margin-bottom: 5px;
+}
+
+
+/* Mengatur deskripsi kategori menu */
+.menu-card > p {
+    color: #777;
+
+    margin-bottom: 25px;
+}
+
+
+/* Mengatur setiap item makanan/minuman */
+.menu-item {
+    background-color: #f8f4ef;
+
+    padding: 18px;
+
+    border-radius: 15px;
+
+    margin-bottom: 18px;
+
+    display: flex;
+
+    /* Memisahkan nama menu dan harga */
+    justify-content: space-between;
+
+    align-items: center;
+
+    transition: 0.3s;
+}
+
+
+/* Efek ketika cursor diarahkan ke item menu */
+.menu-item:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Mengatur nama makanan/minuman */
+.menu-item h3 {
+    color: #2b211d;
+
+    margin-bottom: 5px;
+}
+
+
+/* Mengatur deskripsi makanan/minuman */
+.menu-item p {
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+/* Mengatur warna dan ukuran harga */
+.menu-item b {
+    color: #9b6a42;
+
+    font-size: 16px;
+}
+
+
+
+/* =========================================================
+   6. INFORMATION BAR
+   Bar informasi yang berisi keunggulan Kopi Senja.
+========================================================= */
+
+.info-bar {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-around;
+
+    align-items: center;
+
+    gap: 50px;
+
+    padding: 18px 20px;
+
+    background-color: white;
+
+    border-top: 1px solid #e5d8cc;
+
+    border-bottom: 1px solid #e5d8cc;
+
+    color: #806b5b;
+
+    /* Menyembunyikan konten yang keluar dari area */
+    overflow: hidden;
+}
+
+
+/* Mengatur teks di dalam information bar */
+.info-bar span {
+    /* Mencegah teks turun ke baris berikutnya */
+    white-space: nowrap;
+
+    font-size: 14px;
+
+    letter-spacing: 3px;
+}
+
+
+
+/* =========================================================
+   7. GALERI
+   Mengatur section yang berisi kumpulan foto coffee shop.
+========================================================= */
+
+.galeri {
+    width: 100%;
+
+    text-align: center;
+
+    background: #f8f4ef;
+
+    padding: 50px 30px;
+}
+
+
+/* Mengatur subtitle Galeri */
+.galeri .subtitle {
+    color: #9b6a42;
+
+    letter-spacing: 4px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* Mengatur judul galeri */
+.galeri h1 {
+    font-size: 55px;
+
+    margin: 15px 0 60px;
+
+    color: #2b211d;
+}
+
+
+/* Membuat layout gambar menjadi tiga kolom */
+.galeri-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* Mengatur ukuran gambar galeri */
+.galeri-grid img {
+    width: 90%;
+
+    height: 320px;
+
+    /* Memotong gambar agar memenuhi area */
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    transition: 0.3s;
+
+    /* Menunjukkan bahwa gambar dapat diklik */
+    cursor: pointer;
+}
+
+
+/* Efek ketika cursor diarahkan ke gambar */
+.galeri-grid img:hover {
+    transform: scale(1.03);
+}
+
+
+
+/* =========================================================
+   8. LOKASI
+   Mengatur section lokasi, alamat, jam buka, dan akses.
+========================================================= */
+
+.lokasi {
+    width: 90%;
+
+    max-width: 1300px;
+
+    margin: 80px auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+}
+
+
+/* Mengatur container gambar lokasi */
+.lokasi-image {
+    height: 510px;
+
+    background-color: #f8f4ef;
+
+    border: 1px solid #e5d8cc;
+
+    border-radius: 25px;
+
+    /* Memotong gambar mengikuti border-radius */
+    overflow: hidden;
+
+    transition: 0.3s;
+
+    margin-right: 50px;
+}
+
+
+/* Efek hover pada gambar lokasi */
+.lokasi-image:hover {
+    transform: scale(1.03);
+}
+
+
+/* Mengatur gambar lokasi */
+.lokasi-image img {
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+}
+
+
+/* Mengatur card informasi lokasi */
+.lokasi-info {
+    height: 510px;
+
+    background-color: #f8f4ef;
+
+    border: 1px solid #e5d8cc;
+
+    border-radius: 25px;
+
+    padding: 40px;
+
+    margin-left: 50px;
+}
+
+
+/* Mengatur label "LOKASI & JAM BUKA" */
+.lokasi-info > span {
+    color: #9b6a42;
+
+    letter-spacing: 4px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+/* Mengatur judul lokasi */
+.lokasi-info h1 {
+    color: #2b211d;
+
+    font-size: 32px;
+
+    line-height: 1.3;
+
+    margin: 18px 0 30px;
+}
+
+
+/* Mengatur jarak antar informasi lokasi */
+.lokasi .info-item {
+    margin-bottom: 22px;
+}
+
+
+/* Mengatur judul informasi lokasi */
+.lokasi .info-item h3 {
+    color: #2b211d;
+
+    font-size: 16px;
+
+    margin-bottom: 6px;
+}
+
+
+/* Mengatur paragraf informasi lokasi */
+.lokasi .info-item p {
+    color: #666;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+}
+
+
+/* Container tombol lokasi */
+.lokasi-button {
+    display: flex;
+
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+
+/* Mengatur tampilan tombol lokasi */
+.lokasi-button a {
+    text-decoration: none;
+
+    padding: 14px 22px;
+
+    border-radius: 30px;
+
+    border: 1px solid #9b6a42;
+
+    color: #9b6a42;
+
+    transition: 0.3s;
+}
+
+
+/* Mengatur tombol lokasi pertama */
+.lokasi-button a:first-child {
+    background-color: #9b6a42;
+
+    color: white;
+}
+
+
+/* Efek hover tombol lokasi */
+.lokasi-button a:hover {
+    opacity: 0.8;
+
+    transform: translateY(-5px);
+}
+
+
+
+/* =========================================================
+   9. KONTAK
+   Mengatur section kontak yang terdiri dari dua bagian:
+   bagian kiri untuk CTA dan bagian kanan informasi kontak.
+========================================================= */
+
+.kontak {
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: 80px auto 30px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+}
+
+
+/* =========================================================
+   10. KONTAK BAGIAN KIRI
+   Bagian berwarna cokelat yang berisi ajakan untuk
+   menghubungi Kopi Senja.
+========================================================= */
+
+.kontak-kiri {
+    background: #9b6a42;
+
+    color: white;
+
+    padding: 40px;
+
+    border-radius: 30px;
+}
+
+
+/* Mengatur judul pada bagian kontak kiri */
+.kontak-kiri h1 {
+    font-size: 40px;
+
+    margin: 20px 0;
+}
+
+
+/* Mengatur paragraf kontak kiri */
+.kontak-kiri p {
+    line-height: 1.7;
+}
+
+
+/* Container tombol kontak */
+.kontak-button {
+    display: flex;
+
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+
+/* Efek hover tombol kontak */
+.kontak-button a:hover {
+    transform: translateY(-5px);
+
+    opacity: 0.8;
+}
+
+
+/* Mengatur tampilan tombol kontak */
+.kontak-button a {
+    background: white;
+
+    color: #9b6a42;
+
+    padding: 14px 20px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+
+
+/* =========================================================
+   11. KONTAK BAGIAN KANAN
+   Menampilkan informasi telepon, email, dan Instagram.
+========================================================= */
+
+.kontak-kanan {
+    border: 1px solid #e5d8cc;
+
+    border-radius: 30px;
+
+    padding: 40px;
+}
+
+
+/* Mengatur jarak setiap informasi kontak */
+.kontak-info {
+    margin: 25px 0;
+}
+
+
+/* Mengatur teks informasi kontak */
+.kontak-info p {
+    color: #777;
+
+    margin-top: 5px;
+}
+
+
+
+/* =========================================================
+   12. TIGA KOTAK INFORMASI TAMBAHAN
+   Menampilkan informasi tambahan seperti suasana,
+   kegiatan, dan saran waktu berkunjung.
+========================================================= */
+
+.kontak-bawah {
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    /* Membuat tiga kolom */
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+
+    font-size: 15px;
+}
+
+
+/* Mengatur setiap kotak informasi */
+.kontak-bawah div {
+    border: 1px solid #e5d8cc;
+
+    padding: 20px;
+
+    border-radius: 15px;
+}
+
+
+
+/* =========================================================
+   13. FOOTER
+   Mengatur bagian paling bawah website.
+========================================================= */
+
+footer {
+    margin-top: 100px;
+
+    padding: 50px 5%;
+
+    background: #f8f4ef;
+}
+
+
+/* =========================================================
+   14. FOOTER ATAS
+   Membuat tiga kolom yang berisi brand, navigasi,
+   dan informasi kontak.
+========================================================= */
+
+.footer-atas {
+    display: grid;
+
+    /* Kolom pertama dibuat lebih besar */
+    grid-template-columns: 2fr 1fr 1fr;
+
+    gap: 50px;
+}
+
+
+/* Mengatur navigasi footer */
+.footer-nav {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+
+/* Mengatur link navigasi footer */
+.footer-nav a {
+    color: #777;
+
+    text-decoration: none;
+}
+
+
+/* Mengatur paragraf pada footer */
+.footer-kontak p,
+.footer-brand p {
+    color: #777;
+
+    line-height: 1.7;
+}
+
+
+
+/* =========================================================
+   15. FOOTER BAWAH
+   Berisi copyright dan link tambahan seperti Instagram.
+========================================================= */
+
+.footer-bawah {
+    /* Garis pemisah bagian atas */
+    border-top: 1px solid #e5d8cc;
+
+    margin-top: 40px;
+
+    padding-top: 20px;
+
+    display: flex;
+
+    /* Membuat copyright dan link berada di sisi berbeda */
+    justify-content: space-between;
+}
+
+
+
+/* =========================================================
+   16. RESPONSIVE / TAMPILAN HP
+   Media query ini dijalankan ketika ukuran layar
+   maksimal 900px, misalnya tablet dan smartphone.
+========================================================= */
+
+@media (max-width: 900px) {
+
+
+    /* Mengubah kontak menjadi satu kolom */
+    .kontak {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Mengubah tiga kotak informasi menjadi satu kolom */
+    .kontak-bawah {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Mengubah footer menjadi satu kolom */
+    .footer-atas {
+        grid-template-columns: 1fr;
+    }
+
+
+}
